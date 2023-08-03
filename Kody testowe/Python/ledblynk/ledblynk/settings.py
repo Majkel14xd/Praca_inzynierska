@@ -25,7 +25,7 @@ SECRET_KEY = '***REMOVED_DJANGO_SECRET_KEY***'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["192.168.100.12", "lohalhost"]
+ALLOWED_HOSTS = ["192.168.100.12", "lohalhost", "127.0.0.1"]
 
 
 # Application definition
