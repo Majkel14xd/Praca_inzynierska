@@ -6,7 +6,6 @@ document.addEventListener("DOMContentLoaded", function () {
   const rowsPerPage = 7;
   let currentPage = 1;
 
-  // Funkcja wyświetlająca dane na podstawie numeru strony
   function displayPage(page) {
     const startIndex = (page - 1) * rowsPerPage;
     const endIndex = page * rowsPerPage;
@@ -17,7 +16,6 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   }
 
-  // Obsługa przycisków "Poprzednia" i "Następna"
   prevButton.addEventListener("click", function () {
     if (currentPage > 1) {
       currentPage--;
@@ -32,6 +30,5 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
-  // Wyświetl pierwszą stronę przy załadowaniu
   displayPage(currentPage);
 });
