@@ -50,7 +50,7 @@ uint16_t server_port = 3306;
 
 /*Objects*/
 BlynkTimer timer;
-IPAddress serverIP(192, 168, 100, 12);
+IPAddress serverIP(192, 168, 121, 180);
 NewPing sonar(TRIG_PIN_ULTR_SONIC_SENSOR, ECHO_PIN_ULTR_SONIC_SENSOR);
 MySQL_Connection conn((Client *)&client);
 MySQL_Query *query_mem;
