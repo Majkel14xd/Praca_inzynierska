@@ -18,6 +18,7 @@ from django.http import JsonResponse
 from django.db import connection
 from django.core.mail import send_mail
 from django.db.models import *
+from decouple import config
 from datetime import *
 
 def index(request):
@@ -246,7 +247,7 @@ def settings(request):
                 Średnia wartość z czujnika deszczu z ostatnich {last_days} dni wynosi: {rain_sensor_query_result[0]}
                 Średnia wartość z zbiornika wody z deszczu z ostatnich {last_days} dni wynosi: {rain_gaugae_query_result[0]}
                 '''
-                from_email = '***REMOVED_EMAIL_ADDR***'
+                from_email = config('EMAIL_HOST_USER')
                 recipient_list = [email_user]
                 send_mail(email_subject, email_body, from_email,
                           recipient_list)

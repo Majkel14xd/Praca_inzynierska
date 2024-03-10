@@ -13,10 +13,8 @@
   example.
  *************************************************************/
 
-/* Fill-in information from Blynk Device Info here */
-#define BLYNK_TEMPLATE_ID "***REMOVED_BLYNK_TEMPLATE_ID***"
-#define BLYNK_TEMPLATE_NAME "measurementrainsystem"
-#define BLYNK_AUTH_TOKEN "***REMOVED_BLYNK_AUTH_TOKEN***"
+/* Fill-in information from secrets.h (generated from .env) */
+#include "secrets.h"
 
 /* Comment this out to disable prints and save space */
 #define BLYNK_PRINT Serial
@@ -27,8 +25,8 @@
 
 // Your WiFi credentials.
 // Set password to "" for open networks.
-char ssid[] = "***REMOVED_WIFI_SSID***";
-char pass[] = "***REMOVED_WIFI_PASS***";
+char ssid[] = WIFI_SSID;
+char pass[] = WIFI_PASS;
 
 void setup()
 {

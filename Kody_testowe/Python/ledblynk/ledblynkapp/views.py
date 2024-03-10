@@ -3,8 +3,9 @@ import requests
 from django.views.decorators.csrf import csrf_exempt
 from .models import SensorData
 from datetime import datetime
+from decouple import config
 
-BLYNK_AUTH_TOKEN = "***REMOVED_BLYNK_AUTH_TOKEN***"
+BLYNK_AUTH_TOKEN = config("LEDBLYNK_BLYNK_AUTH_TOKEN")
 
 
 @csrf_exempt
@@ -38,7 +39,7 @@ def save_pin_state(request):
     context = {}
     if request.method == "GET":
         try:
-            api_url = "https://blynk.cloud/external/api/get?token=***REMOVED_BLYNK_AUTH_TOKEN***&V0"
+            api_url = f"https://blynk.cloud/external/api/get?token={BLYNK_AUTH_TOKEN}&V0"
             response = requests.get(api_url)
             data = response.json()
 

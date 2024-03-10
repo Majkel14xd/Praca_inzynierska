@@ -1,3 +1,8 @@
 .env
+**/.env
+secrets.h
+**/secrets.h
+__pycache__/
+*.pyc
 /Main/main_prog_mic/passwords_keys.h
 /Main/Strona_Django/rain_measurement_system/rain_measurement_system_app/static/control_panel/password_keys.js

@@ -3,8 +3,8 @@
 REM Set MySQL connection parameters
 set MYSQL_HOST=192.168.100.12
 set MYSQL_PORT=3306
-set MYSQL_USER=Majkel14xd
-set MYSQL_PASSWORD=***REMOVED_DB_PASSWORD***
+set /p MYSQL_USER=Podaj uzytkownika MySQL: 
+set /p MYSQL_PASSWORD=Podaj haslo do MySQL: 
 
 REM Set database name
 set DATABASE_NAME=rain_measurement_system

@@ -1,6 +1,4 @@
-#define BLYNK_TEMPLATE_ID           "***REMOVED_BLYNK_TEMPLATE_ID***"
-#define BLYNK_TEMPLATE_NAME         "LEDTEST"
-#define BLYNK_AUTH_TOKEN            "***REMOVED_BLYNK_AUTH_TOKEN***"
+#include "secrets.h"
 
 #define BLYNK_PRINT Serial
 
@@ -9,8 +7,8 @@
 #include <BlynkSimpleShieldEsp8266.h>
 
 
-char ssid[] = "***REMOVED_WIFI_SSID***";
-char pass[] = "***REMOVED_WIFI_PASS***";
+char ssid[] = WIFI_SSID;
+char pass[] = WIFI_PASS;
 int LED1 = 7;
 int LED2 = 8;
 

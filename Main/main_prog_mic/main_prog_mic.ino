@@ -5,8 +5,7 @@
 #define TRIG_PIN_ULTR_SONIC_SENSOR 18
 #define WATER_SENSOR_ANALOG_PIN 35
 #define RAIN_SENSOR_ANALOG_PIN 34
-#define BLYNK_TEMPLATE_ID "***REMOVED_BLYNK_TEMPLATE_ID***"
-#define BLYNK_TEMPLATE_NAME "measurementrainsystem"
+#include "secrets.h"
 #define BLYNK_PRINT Serial
 #define WATER_SENSOR_POWER_ON_OFF V0
 #define RAIN_SENSOR_POWER_ON_OFF V1
@@ -20,10 +19,8 @@
 #define _MYSQL_LOGLEVEL_ 1
 #define SMTP_server "smtp.gmail.com"
 #define SMTP_Port 587
-#define sender_email "***REMOVED_EMAIL_ADDR***"
 
 /*Includes*/
-#include "passwords_keys.h"
 #include <BlynkSimpleEsp32.h>
 #include <MySQL_Generic.h>
 #include <NTPClient.h>
@@ -35,9 +32,9 @@
 
 /*Variables*/
 byte mac_addr[] = {0xDE, 0xAD, 0xBE, 0xEF, 0xFE, 0xED};
-char ssid[] = "***REMOVED_WIFI_SSID***";
-char pass[] = "***REMOVED_WIFI_PASS***";
-char userdatabse[] = "Majkel14xd";
+char ssid[] = WIFI_SSID;
+char pass[] = WIFI_PASS;
+char userdatabse[] = DATABASE_USER;
 char database[] = "rain_measurement_system";
 char table_water_sensor[] = "water_sensor";
 char table_rain_gaugae[] = "rain_gaugae";

@@ -1,5 +1,9 @@
 import time
 import serial
+from decouple import config
+
+WIFI_SSID = config("WIFI_SSID")
+WIFI_PASS = config("WIFI_PASS")
 
 
 def send_at_command(command):
@@ -24,7 +28,7 @@ print(response)
 
 # Łączymy się z siecią Wi-Fi jako klient (Station)
 print("Connecting to Wi-Fi as Station (Client)...")
-response = send_at_command('AT+CWJAP="***REMOVED_WIFI_SSID***","***REMOVED_WIFI_PASS***"')
+response = send_at_command(f'AT+CWJAP="{WIFI_SSID}","{WIFI_PASS}"')
 print(response)
 
 # Sprawdzamy połączenie Wi-Fi
